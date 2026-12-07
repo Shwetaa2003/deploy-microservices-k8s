@@ -1,0 +1,16 @@
+1. user-service:
+   Base Image: nginx:alpine
+   Custom Image Name: shwetaa2003/user-service:v1
+   Dockerfile: Dockerfile.user
+
+2. product-service:
+   Base Image: nginx:alpine
+   Custom Image Name: shwetaa2003/product-service:v1
+   Dockerfile: Dockerfile.product
+   + HPA configured (min 2 max 5, CPU 50%)
+
+3. order-service:
+   Base Image: nginx:alpine
+   Custom Image Name: shwetaa2003/order-service:v1
+   Dockerfile: Dockerfile.order
+   + PV/PVC (order-pv 1Gi, order-pvc 500Mi)
